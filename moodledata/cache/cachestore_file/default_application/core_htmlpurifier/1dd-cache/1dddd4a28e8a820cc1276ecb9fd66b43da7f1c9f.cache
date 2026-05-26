@@ -1,0 +1,22 @@
+s:737:"<div style="padding:40px;color:#FFFFFF;font-family:Arial;">
+<h1 style="font-size:48px;">🐳 Docker y Contenedores</h1>
+<p style="font-size:24px;">Automatización y despliegue moderno de aplicaciones empresariales mediante contenedores.</p>
+<div style="margin-top:30px;">
+<div style="padding:25px;">
+<h2>📦 Docker</h2>
+<p>Creación y administración de contenedores.</p>
+</div>
+<div style="padding:25px;">
+<h2>⚙️ Docker Compose</h2>
+<p>Orquestación de servicios empresariales.</p>
+</div>
+<div style="padding:25px;">
+<h2>☁️ Microservicios</h2>
+<p>Arquitecturas escalables modernas.</p>
+</div>
+<div style="padding:25px;">
+<h2>🚀 DevOps</h2>
+<p>Automatización CI/CD y despliegues.</p>
+</div>
+</div>
+</div>";

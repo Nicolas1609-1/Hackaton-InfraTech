@@ -1,0 +1,22 @@
+s:796:"<div style="padding:40px;color:#FFFFFF;font-family:Arial;">
+<h1 style="font-size:48px;">🔐 Seguridad Informática</h1>
+<p style="font-size:24px;">Protección de servidores, servicios, usuarios y datos en infraestructuras tecnológicas empresariales.</p>
+<div style="margin-top:30px;">
+<div style="padding:25px;">
+<h2>🛡️ Hardening</h2>
+<p>Fortalecimiento de sistemas Linux y servicios críticos.</p>
+</div>
+<div style="padding:25px;">
+<h2>🔥 Firewall</h2>
+<p>Control de tráfico con reglas de seguridad.</p>
+</div>
+<div style="padding:25px;">
+<h2>🔑 SSH Seguro</h2>
+<p>Administración remota protegida y buenas prácticas.</p>
+</div>
+<div style="padding:25px;">
+<h2>📦 Backups</h2>
+<p>Recuperación ante fallos y continuidad del servicio.</p>
+</div>
+</div>
+</div>";

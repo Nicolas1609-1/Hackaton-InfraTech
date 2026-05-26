@@ -1,0 +1,22 @@
+s:769:"<div style="padding:40px;color:#FFFFFF;font-family:Arial;">
+<h1 style="font-size:48px;">🗄️ Bases de Datos Empresariales</h1>
+<p style="font-size:24px;">Administración y diseño de sistemas de bases de datos para entornos corporativos modernos.</p>
+<div style="margin-top:30px;">
+<div style="padding:25px;">
+<h2>🛢️ MariaDB</h2>
+<p>Administración de bases de datos relacionales.</p>
+</div>
+<div style="padding:25px;">
+<h2>📊 SQL</h2>
+<p>Consultas y manipulación de datos empresariales.</p>
+</div>
+<div style="padding:25px;">
+<h2>🔄 Backups</h2>
+<p>Respaldo y recuperación de información crítica.</p>
+</div>
+<div style="padding:25px;">
+<h2>🔐 Seguridad DB</h2>
+<p>Protección y control de acceso a datos.</p>
+</div>
+</div>
+</div>";

@@ -1,0 +1,55 @@
+s:2496:"<div><span class="hero-tag">D'Game Engineers Inc. · UNAB Bucaramanga</span>
+<h1>Aprende, crea y<br />transforma el futuro</h1>
+<p>InfraTech LMS es la plataforma académica de ingeniería donde los estudiantes acceden a cursos, laboratorios virtuales y recursos de clase diseñados por docentes de la Universidad Autónoma de Bucaramanga.</p>
+<div class="hero-btns"><a class="btn-hero-primary" href="/login/index.php">Iniciar sesión</a> <a class="btn-hero-secondary" href="/course/index.php">Ver cursos disponibles</a></div>
+</div>
+<div>
+<div class="stat-card"><span class="stat-icon">🎓</span>
+<div class="stat-number">500+</div>
+<div class="stat-label">Estudiantes activos</div>
+</div>
+<div class="stat-card"><span class="stat-icon">📚</span>
+<div class="stat-number">30+</div>
+<div class="stat-label">Cursos disponibles</div>
+</div>
+<div class="stat-card"><span class="stat-icon">👨‍🏫</span>
+<div class="stat-number">20+</div>
+<div class="stat-label">Docentes expertos</div>
+</div>
+<div class="stat-card"><span class="stat-icon">🏆</span>
+<div class="stat-number">98%</div>
+<div class="stat-label">Satisfacción</div>
+</div>
+</div>
+<div>
+<div class="section-title">¿Por qué InfraTech LMS?</div>
+<div class="section-sub">Una plataforma pensada para la ingeniería moderna</div>
+<div class="features-grid">
+<div class="feature-card">
+<div class="feature-icon-wrap" style="background:#e8f0fe;">💻</div>
+<h3>Laboratorios virtuales</h3>
+<p>Practica con entornos reales de redes, servidores y bases de datos desde el navegador.</p>
+</div>
+<div class="feature-card">
+<div class="feature-icon-wrap" style="background:#e6f4ea;">📡</div>
+<h3>Contenido actualizado</h3>
+<p>Material alineado con las tecnologías más demandadas en la industria TI colombiana.</p>
+</div>
+<div class="feature-card">
+<div class="feature-icon-wrap" style="background:#fef7e0;">🎯</div>
+<h3>Seguimiento de progreso</h3>
+<p>Visualiza tu avance por curso, actividad y competencia en tiempo real.</p>
+</div>
+<div class="feature-card">
+<div class="feature-icon-wrap" style="background:#fce8e6;">🔒</div>
+<h3>Acceso seguro</h3>
+<p>Plataforma con HTTPS, autenticación institucional y respaldo de datos diario.</p>
+</div>
+</div>
+</div>
+<div>
+<div>
+<h2>¿Ya tienes tu cuenta?</h2>
+<p>Inicia sesión con tus credenciales institucionales de UNAB para acceder a tus cursos.</p>
+</div>
+<a class="btn-cta" href="/login/index.php">Ingresar al aula →</a></div>";

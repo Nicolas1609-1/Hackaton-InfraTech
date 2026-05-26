@@ -1,0 +1,22 @@
+s:901:"<div style="background:#FFFFFF;padding:35px;border-left:10px solid #2563eb;margin:20px 0;">
+<h1 style="color:#0f172a;font-size:42px;margin-bottom:15px;">🐧 Administración Linux</h1>
+<p style="font-size:20px;color:#475569;line-height:1.8;">Aprende administración profesional de servidores Ubuntu Linux utilizados en infraestructuras empresariales modernas.</p>
+<div style="margin-top:35px;">
+<div style="background:#eff6ff;padding:25px;">
+<h3>👥 Usuarios</h3>
+<p>Administración y permisos Linux.</p>
+</div>
+<div style="background:#eff6ff;padding:25px;">
+<h3>🌐 SSH</h3>
+<p>Acceso remoto seguro empresarial.</p>
+</div>
+<div style="background:#eff6ff;padding:25px;">
+<h3>⚡ Bash</h3>
+<p>Automatización mediante scripting.</p>
+</div>
+<div style="background:#eff6ff;padding:25px;">
+<h3>🛡️ Seguridad</h3>
+<p>Hardening y protección del servidor.</p>
+</div>
+</div>
+</div>";

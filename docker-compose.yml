@@ -1,0 +1,28 @@
+services:
+  db:
+    image: mariadb:11
+    container_name: infratech_mariadb
+    restart: unless-stopped
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci --skip-character-set-client-handshake
+    environment:
+      MYSQL_DATABASE: moodle
+      MYSQL_USER: moodleuser
+      MYSQL_PASSWORD: "MoodleDB2026*"
+      MYSQL_ROOT_PASSWORD: "RootDB2026*"
+    volumes:
+      - mariadb_data:/var/lib/mysql
+
+  moodle:
+    build: ./moodle
+    container_name: infratech_moodle
+    restart: unless-stopped
+    depends_on:
+      - db
+    ports:
+      - "8080:80"
+    volumes:
+      - ./html:/var/www/html
+      - ./moodledata:/var/moodledata
+
+volumes:
+  mariadb_data:

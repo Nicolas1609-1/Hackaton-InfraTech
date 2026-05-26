@@ -1,0 +1,138 @@
+a:9:{s:15:"backgroundimage";s:0:"";s:10:"brandcolor";s:0:"";s:20:"loginbackgroundimage";s:0:"";s:6:"preset";s:12:"default.scss";s:11:"presetfiles";s:0:"";s:4:"scss";s:1886:"// Fondo general
+body {
+    background-color: #f7f9fc;
+}
+
+// Navbar clara
+.navbar {
+    background-color: #ffffff !important;
+    border-bottom: 2px solid #4f8cff;
+}
+
+// Links navbar
+.navbar .nav-link {
+    color: #2b2d42 !important;
+}
+
+.navbar .nav-link:hover {
+    color: #4f8cff !important;
+}
+
+// Marca/logo
+.navbar .navbar-brand {
+    color: #2b2d42 !important;
+    font-weight: 700;
+}
+
+// Sidebar más suave
+#nav-drawer,
+.drawer {
+    background-color: #eef3ff !important;
+}
+
+#nav-drawer .list-group-item,
+.drawer .list-group-item {
+    background: transparent !important;
+    color: #2b2d42 !important;
+}
+
+#nav-drawer .list-group-item:hover,
+.drawer .list-group-item:hover {
+    background-color: rgba(79,140,255,.1) !important;
+    color: #356fe0 !important;
+}
+
+// Cards
+.card,
+.dashboard-card,
+.block {
+    background-color: #ffffff !important;
+    border: 1px solid #e8eefc !important;
+    border-radius: 12px !important;
+}
+
+// Headers
+.card-header,
+.block .card-header {
+    background-color: #f5f8ff !important;
+    color: #2b2d42 !important;
+    border-bottom: 1px solid #e8eefc !important;
+}
+
+// Botones
+.btn-primary {
+    background-color: #4f8cff !important;
+    border-color: #4f8cff !important;
+}
+
+.btn-primary:hover {
+    background-color: #356fe0 !important;
+    border-color: #356fe0 !important;
+}
+
+// Links
+a {
+    color: #4f8cff;
+}
+
+a:hover {
+    color: #356fe0;
+}
+
+// Footer
+#page-footer,
+footer.footer {
+    background-color: #ffffff !important;
+    border-top: 1px solid #dfe7fa;
+    color: #6b7280 !important;
+}
+
+#page-footer a,
+footer.footer a {
+    color: #4f8cff !important;
+}
+
+// Tablas
+.generaltable th {
+    background-color: #eef3ff !important;
+    color: #2b2d42 !important;
+}
+
+// Progress
+.progress-bar {
+    background-color: #4f8cff !important;
+}";s:7:"scsspre";s:907:"// ═══════════════════════════════════════
+// InfraTech LMS — Paleta equilibrada
+// ═══════════════════════════════════════
+
+$primary: #4f8cff;
+$secondary: #6c8ebf;
+
+$success: #2eaf7d;
+$warning: #ffca3a;
+$danger: #e85d75;
+$info: #4cc9f0;
+
+$body-bg: #f7f9fc;
+$body-color: #2b2d42;
+
+$link-color: #4f8cff;
+$link-hover-color: #356fe0;
+
+$navbar-bg: #ffffff;
+
+$navbar-dark-color: #2b2d42;
+$navbar-dark-hover-color: #4f8cff;
+$navbar-dark-active-color: #356fe0;
+$navbar-dark-brand-color: #2b2d42;
+
+$font-family-sans-serif: 'Inter', sans-serif;
+$headings-font-family: 'Roboto Slab', serif;
+
+$headings-color: #2b2d42;
+
+$border-radius: .5rem;
+$border-radius-lg: .8rem;
+
+$card-border-radius: .8rem;
+$card-border-color: #e8eefc;";s:15:"unaddableblocks";s:45:"navigation,settings,course_list,section_links";s:7:"version";s:10:"2024100700";}
